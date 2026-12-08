@@ -36,7 +36,7 @@
 <details>
 <summary>$$\color{#C34F51}\texttt{awards}$$</summary>
 
-hPt's Childe in !! : : [Ponytowns-rewards](https://github.com/Ponytowns-rewards)   ,   [pt-nominations](https://github.com/pt-nominations)   ,   [pt-fashion](https://github.com/pt-fashion)   ,   [pt-contributers](https://github.com/pt-contributers)   ,   [ponychievements](https://github.com/ponychievements)   ,   [THE-TEMPIST](https://github.com/THE-TEMPIST)  ,   [piddlesjet](https://github.com/piddlesjet)  ,   [Knox-Event](https://github.com/Knox-Event)   ,   [pt-everypony](https://github.com/pt-everypony)   ,   thank you so much <3
+Pt's Childe in !! : : [Ponytowns-rewards](https://github.com/Ponytowns-rewards)   ,   [pt-nominations](https://github.com/pt-nominations)   ,   [pt-fashion](https://github.com/pt-fashion)   ,   [pt-contributers](https://github.com/pt-contributers)   ,   [ponychievements](https://github.com/ponychievements)   ,   [THE-TEMPIST](https://github.com/THE-TEMPIST)  ,   [piddlesjet](https://github.com/piddlesjet)  ,   [Knox-Event](https://github.com/Knox-Event)   ,   [pt-everypony](https://github.com/pt-everypony)   [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)   ,   thank you so much <3
 
 
 </details>
