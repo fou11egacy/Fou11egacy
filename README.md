@@ -1,5 +1,4 @@
 <div align="center">
- <img src="https://readmewidgets.dev/fou11egacy/typing?v=1" width="56%" alt="Typing Text"/>
 </div>
 <br>
 <br>
@@ -11,24 +10,22 @@
 
 <div align="center">
 
-<br>
 
-<br>
-
-<img src="https://ajaxgrphics.carrd.co/assets/images/image10.png?v=6fb293aa">
 
 
 </div>
 
 <br clear="all">
-<br>
 
 
 <div align="center">
 
 <br>
 
-[ata](https://fou11egacy.atabook.org/) 　　 [tree!!!!](https://decomytree.net/t/m8YXRZ) 　　 remaking other socials lalala
+[ata](https://fou11egacy.atabook.org/) 　　 [tree!!!!](https://decomytree.net/t/m8YXRZ) 　　 
+<br>
+<br>
+revamping style ok brb w new ones
 
 <br>
 <br>
