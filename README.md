@@ -21,8 +21,6 @@
 <div align="center">
 
 <br>
-
-[ata](https://fou11egacy.atabook.org/) 　　 [tree!!!!](https://decomytree.net/t/m8YXRZ) 　　 
 <br>
 <br>
 revamping style ok brb w new ones
