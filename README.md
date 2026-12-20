@@ -1,47 +1,51 @@
 <div align="center">
-</div>
+<br>
+<img src="https://ajaxgrphics.carrd.co/assets/images/image02.png?v=cc4559c2" width="60%">       
+
+  <br>
+  <br>
+  <br>
+  // the 
+$$\color{#c6cdda}\texttt{ᴍʏ 　ʀᴇᴠᴇʀɪᴇ 　, 　ᴇɴʀᴀᴘᴛᴜʀᴇᴅ　ʙʏ　ᴛʜᴇ　ᴀʙʏꜱꜱ}$$ 
 <br>
 <br>
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=fou11egacy&label=comrades&color=000000&style=flat">
-</div>
-<!-- ROW 1: small image left, chibi right, text centered between -->
-
-<div align="center">
-
-
-
-
-</div>
-
-<br clear="all">
-
-
-<div align="center">
+<img src="https://ajaxgrphics.carrd.co/assets/images/image04.png?v=6b58d83c">
+<br>
+<br>
+<img src="https://komarev.com/ghpvc/?username=fou11egacy&label=+days+in+the+abyss&color=c6cdda&style=flat">
 
 <br>
 <br>
 <br>
-revamping style ok brb w new ones
 
-<br>
+[ata](https://narwhal.atabook.org/)
+
 <br>
 
 <details>
-<summary>$$\color{#C34F51}\texttt{awards}$$</summary>
+<summary>awards !</summary>
 
-Pt's Childe in !! : : [Ponytowns-rewards](https://github.com/Ponytowns-rewards)   ,   [pt-nominations](https://github.com/pt-nominations)   ,   [pt-fashion](https://github.com/pt-fashion)   ,   [pt-contributers](https://github.com/pt-contributers)   ,   [ponychievements](https://github.com/ponychievements)   ,   [THE-TEMPIST](https://github.com/THE-TEMPIST)  ,   [piddlesjet](https://github.com/piddlesjet)  ,   [Knox-Event](https://github.com/Knox-Event)   ,   [pt-everypony](https://github.com/pt-everypony)   [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)   ,  [juminotown](https://github.com/juminotown)   ,    thank you so much <3
+<div align="center">
+
+<br>
+
+  [pt's tartaglia/childe/ajax](https://github.com/Ponytowns-rewards) <br>
+  [pt's childe !](https://github.com/pt-nominations) <br>
+  [pt's childe! (2)](https://github.com/pt-fashion) <br>
+  [pt's childe (3)](https://github.com/pt-contributers) <br>
+  [pt's childe (4)](https://github.com/ponychievements) <br>
+  [pt's tartaglia](https://github.com/THE-TEMPIST) <br>
+  [pt's childe & is always online !](https://github.com/piddlesjet) <br>
+  [pt's tartaglia ajax childe & is a zombie!](https://github.com/Knox-Event) <br>
+  [pt's childe (5)](https://github.com/pt-everypony) <br>
+  [NAUGHTY list!](https://github.com/PT-OF-CHRISTMAS) <br>
+  [pt's childe (6)](https://github.com/juminotown) <br>
+  [pt's childe (7)](https://github.com/pt-ship-nominations) <br>
 
 
+  
+  
 </details>
-
-</div>
-
-<div align=center>
-<br clear="all">
-<img src="https://ajaxgrphics.carrd.co/assets/images/image11.png?v=99929b02" width="60%"> 
-<br>
 <br>
 
-<br clear="all">
+<img src="https://ajaxgrphics.carrd.co/assets/images/image03.png?v=2aba8f2e" width="60%">
