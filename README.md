@@ -6,10 +6,13 @@
   <br>
   <br>
  
-$$\color{#c6cdda}\texttt{ᴍʏ 　ʀᴇᴠᴇʀɪᴇ 　, 　ᴇɴʀᴀᴘᴛᴜʀᴇᴅ　ʙʏ　ᴛʜᴇ　ᴀʙʏꜱꜱ}$$ 
+$$\color{#c6cdda}\texttt{"　my　reverie,　enraptured　by　the　abyss　"}$$ 
+
 <br>
 <br>
-<img src="https://ajaxgrphics.carrd.co/assets/images/image04.png?v=6b58d83c">
+
+<img src="https://ajaxgrphics.carrd.co/assets/images/image04.png?v=2aba8f2e">
+
 <br>
 <br>
 <img src="https://komarev.com/ghpvc/?username=fou11egacy&label=+days+in+the+abyss&color=c6cdda&style=flat">
