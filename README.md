@@ -44,6 +44,7 @@ $$\color{#c6cdda}\texttt{"　my　reverie,　enraptured　by　the　abyss　"}$
   [NAUGHTY list!](https://github.com/PT-OF-CHRISTMAS) <br>
   [pt's childe (6)](https://github.com/juminotown) <br>
   [pt's childe (7)](https://github.com/pt-ship-nominations) <br>
+  [pt's tartaglia (2)](https://github.com/PT-LIMINAL-TITLES) <br>
 
 
   
