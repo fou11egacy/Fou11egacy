@@ -21,7 +21,7 @@ $$\color{#c6cdda}\texttt{"　my　reverie,　enraptured　by　the　abyss　"}$
 <br>
 <br>
 
-[ata](https://narwhal.atabook.org/)　@　[pronouns](https://en.pronouns.page/@aajaxx) 　@　[🎄](https://decomytree.net/t/m8YXRZ)
+[ata](https://narwhal.atabook.org/)　@　[pronouns](https://en.pronouns.page/@aajaxx) 　
 
 <br>
 
