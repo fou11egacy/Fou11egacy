@@ -40,7 +40,7 @@ $$\color{#c6cdda}\texttt{"　my　reverie,　enraptured　by　the　abyss　"}$
   [pt's tartaglia](https://github.com/THE-TEMPIST) <br>
   [pt's childe & is always online !](https://github.com/piddlesjet) <br>
   [pt's tartaglia ajax childe & is a zombie!](https://github.com/Knox-Event) <br>
-  [pt's childe (5)](https://github.com/pt-everypony) <br>
+  [pt's childe (5) , pt's childe fictkin , pt's #1 zhongchi shipper >_&](https://github.com/pt-everypony) <br>
   [NAUGHTY list!](https://github.com/PT-OF-CHRISTMAS) <br>
   [pt's childe (6)](https://github.com/juminotown) <br>
   [pt's childe (7)](https://github.com/pt-ship-nominations) <br>
